@@ -112,7 +112,7 @@ Product and visual images were sourced from Unsplash, using photographs availabl
 
 ## GitHub Link
 
-https://github.com/HunchyBunchy26/javascript-project-nt.git
+https://hunchybunchy26.github.io/javascript-project-nt/
 
 
 ## Previous Failed Commitments
